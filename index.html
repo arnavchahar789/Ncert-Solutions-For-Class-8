@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NCERT Solutions for Class 8</title>
+<meta name="description" content="NCERT Solutions for Class 8 - all subjects, chapters and premium plans." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <!-- HOME -->
+  <div class="page active" id="page-home">
+    <div class="topbar">
+      <button class="icon-btn menu-btn" id="openDrawer" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+      <h1 class="title">Class 8</h1>
+      <span></span>
+    </div>
+
+    <div class="grid" id="subjectsGrid"></div>
+
+    <div class="promo">
+      <p>Get our premium plans to enjoy ad free experience.</p>
+      <button class="pill" data-go="premium">Get Premium</button>
+    </div>
+  </div>
+
+  <!-- SUBJECT -->
+  <div class="page" id="page-subject">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title" id="subjectTitle">Subject</h1>
+      <button class="icon-btn" data-go="premium" aria-label="Premium">&#128722;</button>
+    </div>
+    <div class="subject-options" id="chaptersList"></div>
+  </div>
+
+  <!-- PREMIUM -->
+  <div class="page" id="page-premium">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">Premium</h1>
+      <span></span>
+    </div>
+    <div class="premium-list" id="premiumList"></div>
+  </div>
+
+  <!-- VIEWER -->
+  <div class="page viewer-page" id="page-viewer">
+    <div class="viewer-topbar">
+      <button class="viewer-back-btn" data-go="subject" aria-label="Back">&#8592;</button>
+      <h1 class="viewer-title" id="viewerTitle"></h1>
+      <span></span>
+    </div>
+    <div class="viewer-scroll" id="viewerScroll"></div>
+  </div>
+</div>
+
+<!-- Drawer -->
+<div class="drawer-scrim" id="drawerScrim"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-menu">
+    <div class="drawer-row" data-drawer-go="premium"><span class="drawer-icon">&#128081;</span><span>Get Premium</span><span></span></div>
+    <div class="drawer-row" data-toast="FAQs"><span class="drawer-icon">&#10067;</span><span>FAQs</span><span></span></div>
+    <div class="drawer-row" data-toast="Privacy Policy"><span class="drawer-icon">&#128737;&#65039;</span><span>Privacy Policy</span><span></span></div>
+    <div class="drawer-row" data-toast="Thanks for rating"><span class="drawer-icon">&#11088;</span><span>Rate Us</span><span></span></div>
+    <div class="divider"></div>
+    <div class="drawer-row" data-drawer-go="contact"><span class="drawer-icon">&#128233;</span><span>Contact Us</span><span></span></div>
+    <div class="drawer-row" data-drawer-go="whatsnew"><span class="drawer-icon">&#128226;</span><span>What's New</span><span></span></div>
+    <div class="drawer-row" data-drawer-go="request"><span class="drawer-icon">&#128218;</span><span>Request Solutions</span><span></span></div>
+    <div class="drawer-row" data-drawer-go="howto"><span class="drawer-icon">&#10067;</span><span>How to Use</span><span></span></div>
+    <div class="drawer-row" data-drawer-go="support"><span class="drawer-icon">&#10084;&#65039;</span><span>Support Development</span><span></span></div>
+    <div class="drawer-row" data-drawer-go="about"><span class="drawer-icon">&#128221;</span><span>About App</span><span></span></div>
+    <div class="drawer-row" data-drawer-go="updates"><span class="drawer-icon">&#128260;</span><span>Check for Updates</span><span></span></div>
+  </div>
+</aside>
+
+<!-- CONTACT US -->
+  <div class="page page--info" id="page-contact">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">Contact Us</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight">
+        <div class="info-icon">&#128233;</div>
+        <h2 class="info-title">Email Us</h2>
+        <p class="info-text">arnavchahar789@gmail.com</p>
+        <a class="info-btn" href="mailto:arnavchahar789@gmail.com">Send Email</a>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">&#128172;</div>
+        <h2 class="info-title">What can we help with?</h2>
+        <p class="info-text">&#8226; Missing chapters or solutions<br>&#8226; App bugs or issues<br>&#8226; Premium billing queries<br>&#8226; General feedback</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">&#9200;</div>
+        <h2 class="info-title">Response Time</h2>
+        <p class="info-text">We typically reply within 24&#8211;48 hours. Please mention subject, chapter name, and issue clearly.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHAT'S NEW -->
+  <div class="page page--info" id="page-whatsnew">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">What's New</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight">
+        <div class="info-badge">v2.0.0 &#8212; June 2026</div>
+        <h2 class="info-title">Latest Update</h2>
+        <p class="info-text">&#10003; Mathematics module added (13 chapters)<br>&#10003; English split into Honeydew &amp; Poem<br>&#10003; Single-column layout for all subjects<br>&#10003; Menu redesigned with new sections<br>&#10003; Duplicate header bug fixed</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128218; Coming Soon</h2>
+        <p class="info-text">&#8226; More Mathematics solution pages<br>&#8226; Hindi &amp; Sanskrit extra chapters<br>&#8226; Offline access for Premium users<br>&#8226; Dark mode support</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- REQUEST SOLUTIONS -->
+  <div class="page page--info" id="page-request">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">Request Solutions</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight">
+        <div class="info-icon">&#128218;</div>
+        <h2 class="info-title">Missing a Chapter?</h2>
+        <p class="info-text">Email us the details and we will add it as soon as possible.</p>
+        <a class="info-btn" href="mailto:arnavchahar789@gmail.com?subject=Solution%20Request&body=Subject%3A%20%0AChapter%20Number%3A%20%0AChapter%20Name%3A%20">Request via Email</a>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128221; What to include</h2>
+        <p class="info-text">&#8226; Subject name (e.g. Science)<br>&#8226; Chapter number (e.g. Ch. 5)<br>&#8226; Chapter title<br>&#8226; Your class (Class 8)</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">&#9200;</div>
+        <h2 class="info-title">Turnaround Time</h2>
+        <p class="info-text">Most requests fulfilled within 3&#8211;7 working days. We prioritise most-requested chapters first.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW TO USE -->
+  <div class="page page--info" id="page-howto">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">How to Use</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight">
+        <h2 class="info-title">&#128218; Quick Guide</h2>
+        <p class="info-text">4 simple steps to find any NCERT solution.</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">Step 1 &#8212; Pick a Subject</h2>
+        <p class="info-text">On the home screen tap any subject card &#8212; Mathematics, Science, English, Hindi, Sanskrit, History, Geography, or Civics.</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">Step 2 &#8212; Pick a Chapter</h2>
+        <p class="info-text">Scroll through the chapter list and tap the chapter you need. Chapters are listed in order.</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">Step 3 &#8212; Read Solutions</h2>
+        <p class="info-text">Scroll through the solution pages. Tap the &#8592; arrow at the top to go back to chapters.</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">Step 4 &#8212; Get Premium</h2>
+        <p class="info-text">Open the menu (&#9776;) and tap <strong>Get Premium</strong> to unlock ad-free experience and all premium content.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPORT DEVELOPMENT -->
+  <div class="page page--info" id="page-support">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">Support Development</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight">
+        <div class="info-icon">&#10084;&#65039;</div>
+        <h2 class="info-title">Keep This App Free</h2>
+        <p class="info-text">Made with love for Class 8 students. Your support helps add more solutions and keep the app running.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">&#128081;</div>
+        <h2 class="info-title">Get Premium</h2>
+        <p class="info-text">Best way to support us. Ad-free experience + all content &#8212; starting at just &#8377;70.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">&#11088;</div>
+        <h2 class="info-title">Rate Us on Play Store</h2>
+        <p class="info-text">A 5-star rating helps more students discover this app. Takes 10 seconds and means everything!</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">&#128226;</div>
+        <h2 class="info-title">Share with Friends</h2>
+        <p class="info-text">Share with classmates. The more students we reach, the more we can improve and add.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT APP -->
+  <div class="page page--info" id="page-about">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">About App</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight">
+        <div class="info-icon">&#127891;</div>
+        <h2 class="info-title">Class 8 NCERT Solutions</h2>
+        <p class="info-text">Free, complete solution guide for all Class 8 NCERT textbooks &#8212; available anytime, anywhere.</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128218; Subjects Covered</h2>
+        <p class="info-text">Mathematics &bull; Science &bull; English (Honeydew + Poem) &bull; Hindi &bull; Sanskrit &bull; History &bull; Geography &bull; Civics</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128101; Developer</h2>
+        <p class="info-text">Made by <strong>Arnav Chahar</strong><br>&#128233; arnavchahar789@gmail.com</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128203; Version Info</h2>
+        <p class="info-text">Version: <strong>2.0.0</strong><br>Last Updated: <strong>June 2026</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHECK FOR UPDATES -->
+  <div class="page page--info" id="page-updates">
+    <div class="topbar">
+      <button class="icon-btn" data-go="home" aria-label="Back">&larr;</button>
+      <h1 class="title">Check for Updates</h1>
+      <span></span>
+    </div>
+    <div class="info-page">
+      <div class="info-card info-card--highlight" id="updateStatusCard">
+        <div class="info-icon">&#128260;</div>
+        <h2 class="info-title" id="updateTitle">Checking&hellip;</h2>
+        <p class="info-text" id="updateText">Please wait while we check for the latest version.</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128203; Current Version</h2>
+        <p class="info-text">You are running <strong>Version 2.0.0</strong> (June 2026).</p>
+      </div>
+      <div class="info-card">
+        <h2 class="info-title">&#128241; Auto Updates</h2>
+        <p class="info-text">Enable auto-update on the Play Store to always get the latest solutions and fixes automatically.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Notification dialog -->
+<div class="dialog-scrim" id="dialogScrim"></div>
+<div class="dialog" id="notifyDialog">
+  <div class="bell">&#128276;</div>
+  <h2>Allow Class 8 NCERT Solutions to send you notifications?</h2>
+  <button class="dlg-btn" id="allowBtn">ALLOW</button>
+  <button class="dlg-btn" id="denyBtn">DON'T ALLOW</button>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- Mathematics module (model → repository → module) -->
+<script src="mathematics/mathematics.model.js"></script>
+<script src="mathematics/mathematics.repository.js"></script>
+<script src="mathematics/mathematics.routes.js"></script>
+<script src="mathematics/mathematics.module.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
